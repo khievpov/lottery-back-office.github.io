@@ -46,8 +46,7 @@ export default defineConfig((ctx) => {
 
       // rebuildCache: true, // rebuilds Vite/linter/etc cache on startup
 
-      // GitHub Pages serves the app from /lottery-back-office/
-      publicPath: ctx.prod ? '/lottery-back-office/' : '/',
+      publicPath: '/', // served from the root of lottery-kh.com
       // analyze: true,
       // env: {},
       // rawDefine: {}
