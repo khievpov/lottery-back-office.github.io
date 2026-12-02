@@ -46,7 +46,7 @@ export default defineConfig((ctx) => {
 
       // rebuildCache: true, // rebuilds Vite/linter/etc cache on startup
 
-      publicPath: '/lottery-back-office.github.io/', // GitHub project-site path. Change to '/' when lottery-kh.com DNS is ready
+      publicPath: '/', // served from the root of lottery-kh.com
       // analyze: true,
       // env: {},
       // rawDefine: {}
